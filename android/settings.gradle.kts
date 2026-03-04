@@ -14,6 +14,18 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
+        // Flutter engine repositories
+        maven { url = uri("${settingsDir}/../.android/Flutter/engine") }
+        maven { url = uri("${settingsDir}/../build/host/outputs/repo") }
+        maven { url = uri("${settingsDir}/../.android/Flutter/build/host/outputs/repo") }
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_PROJECT)
+    repositories {
+        google()
+        mavenCentral()
     }
 }
 

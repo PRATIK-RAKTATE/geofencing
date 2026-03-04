@@ -1,6 +1,15 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Location permissions for Google Maps myLocation and updates -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <!-- Optional for background geofencing; can be removed if not needed -->
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <!-- Required for foreground services used to keep location tracking alive -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <!-- Wake lock to keep device awake during background tracking -->
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <application
-        android:label="google_reminder"
+        android:label="GeoRemind"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
@@ -30,6 +39,11 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
+        
+        <!-- Google Maps API Key -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBDWBpCIpQMnW17PVdzESsX0VVi8xKHVRA" />
     </application>
     <!-- Required to query activities that can process text, see:
          https://developer.android.com/training/package-visibility and

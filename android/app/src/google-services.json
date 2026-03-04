@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1087560172039",
+    "project_id": "geo-triggered-reminder",
+    "storage_bucket": "geo-triggered-reminder.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1087560172039:android:faca394de9925e23f1e0a2",
+        "android_client_info": {
+          "package_name": "com.example.google_reminder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZOR-4z1ILF-Rz9TldNUSTHbvF830FZy4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
